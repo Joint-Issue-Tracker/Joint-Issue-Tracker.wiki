@@ -20,11 +20,11 @@ Attach any images or files in this section. If you're including example tags to 
 # Bug Issue
 This section covers what information we are expecting when submitting bugs. Bugs are about any issues with existing features that cause issues for the designers. An example of a bug would be "Sapien crashes when I click the climb hints folder in the UI".
 
-## Which game's editing kit does your feedback pertain to?
-Here you will select what toolkit your feedback applies to.
+## Which game's editing kit is affected by the issue?
+Here you will select what toolkit your bug applies to.
 
-## Which tools does this feedback concern?
-This section will be where you input the tools that are affected by your feedback. For example if I submit feedback for a new tool command then the affected tools would be "Tool". If I submit feedback for better keybinds then the affected tools would be "Standalone, Sapien" 
+## Which tools are affected by the issue?
+This section will be where you input the tools that are affected by your issue. For example if I submit a bug that says "Shader renders weird if you look at it from an angle" then you would tick Sapien, Standalone, and MCC.
 
 ## Issue description
 This is where you will describe the issue. Exactly what happens and any guesses or details as to why. For example "Seems that tool has started compiling text files wrong. Seems that it mixes up certain actions and it makes the UI output weird results". Make sure you narrow down the results correctly.

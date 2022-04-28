@@ -39,6 +39,11 @@ game_start levels\atlas\sc100\sc100"
 2. Once the level has loaded try bringing up the PDA by pressing TAB on your keyboard. It should instantly close every time.
 3. Now try rapidly pressing TAB three times like you're doing a quick time event in a cutscene or something. It should actually stay up now.
 
+If a part of your steps is affected by another ticket then be sure to bring it up by linking to that issue in your report. For example:
+
+1. Open Standalone and type the following command If #10 has not been solved yet then you will need to press the console key twice to open it.:
+
+
 ## How often does the issue occur?
 How often can you trigger this issue? I don't expect you to do math and get a percentage but do your best attempt at getting an accurate value. Helps us gauge what we're getting into.
 

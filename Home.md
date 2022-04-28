@@ -33,7 +33,9 @@ This is where you will describe the issue. Exactly what happens and any guesses 
 Steps on how to reproduce the issue one step at a time. Be as descriptive as possible. Your grandma should be able to follow the steps you write out. Making it easier on us will make us have to spend less time correcting your issue. Here's an example
 
 1. Open Standalone and type the following command:
+
 game_start levels\atlas\sc100\sc100"
+
 2. Once the level has loaded try bringing up the PDA by pressing TAB on your keyboard. It should instantly close every time.
 3. Now try rapidly pressing TAB three times like you're doing a quick time event in a cutscene or something. It should actually stay up now.
 
